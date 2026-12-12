@@ -1,0 +1,861 @@
+{
+ "validation": {
+  "fires": 34,
+  "storms": 1310,
+  "flows": 303,
+  "models": {
+   "published M1": {
+    "log_loss": 0.5438980539386726,
+    "brier": 0.15535685476719546,
+    "auc": 0.8477325388944058,
+    "mean_predicted": 0.3693996044491854,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -1.29587542909124,
+    "calibration_slope": 0.49482629402867956,
+    "log_loss_fires_equal": 0.7327964169345219
+   },
+   "M1 recalibrated": {
+    "log_loss": 0.41551546551057605,
+    "brier": 0.1300847022028758,
+    "auc": 0.8151880729284448,
+    "mean_predicted": 0.23668364553463755,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -0.24991431958709456,
+    "calibration_slope": 0.8225835319070331,
+    "log_loss_fires_equal": 0.5466698123156094
+   },
+   "M1 refit": {
+    "log_loss": 0.4140358429380601,
+    "brier": 0.1296473943822347,
+    "auc": 0.8159451496291635,
+    "mean_predicted": 0.23607003488357384,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -0.2667200333076686,
+    "calibration_slope": 0.8023922768964427,
+    "log_loss_fires_equal": 0.539667332602232
+   },
+   "rain and soil": {
+    "log_loss": 0.4368138063792815,
+    "brier": 0.13804349225484683,
+    "auc": 0.8308408795199281,
+    "mean_predicted": 0.22792696570007512,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -0.13404574584234646,
+    "calibration_slope": 0.8707447699847136,
+    "log_loss_fires_equal": 0.5420341498888411
+   },
+   "rain only": {
+    "log_loss": 0.44678044060664823,
+    "brier": 0.14048113009552096,
+    "auc": 0.8108537268821222,
+    "mean_predicted": 0.2402750490951283,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -0.2984743738471411,
+    "calibration_slope": 0.7951186419215072,
+    "log_loss_fires_equal": 0.5554529046709278
+   },
+   "base rate": {
+    "log_loss": 0.5595897725724388,
+    "brier": 0.18430885963697483,
+    "auc": 0.20894497592758282,
+    "mean_predicted": 0.22799585944880787,
+    "mean_observed": 0.23129770992366414,
+    "calibration_intercept": -11.70221278346352,
+    "calibration_slope": -8.411480111112906,
+    "log_loss_fires_equal": 0.5912552898833826
+   }
+  },
+  "log_loss_gain": {
+   "M1 recalibrated over published M1": {
+    "mean": 0.12838258842809655,
+    "low": -0.03060545646601034,
+    "high": 0.28131976976664486
+   },
+   "M1 recalibrated over rain and soil": {
+    "mean": 0.02129834086870543,
+    "low": -0.03661197298622778,
+    "high": 0.07413526534980114
+   },
+   "M1 refit over rain and soil": {
+    "mean": 0.022777963441221353,
+    "low": -0.036284291400724145,
+    "high": 0.08046585374026564
+   },
+   "M1 recalibrated over rain only": {
+    "mean": 0.03126497509607206,
+    "low": -0.021666008508046775,
+    "high": 0.08342894739889285
+   }
+  },
+  "reliability": {
+   "published M1": [
+    [
+     0.040019304072745565,
+     0.008,
+     125
+    ],
+    [
+     0.07348453395489657,
+     0.05106382978723404,
+     235
+    ],
+    [
+     0.14289481555894498,
+     0.06563706563706563,
+     259
+    ],
+    [
+     0.26903585679607483,
+     0.17435897435897435,
+     195
+    ],
+    [
+     0.4204030868185578,
+     0.2727272727272727,
+     99
+    ],
+    [
+     0.5863362278724401,
+     0.3113207547169811,
+     106
+    ],
+    [
+     0.9223330181629616,
+     0.6151202749140894,
+     291
+    ]
+   ],
+   "M1 recalibrated": [
+    [
+     0.04606218931298493,
+     0.0,
+     58
+    ],
+    [
+     0.07374847182362904,
+     0.07092198581560284,
+     423
+    ],
+    [
+     0.13916203427373655,
+     0.1525,
+     400
+    ],
+    [
+     0.25682730927792097,
+     0.3125,
+     176
+    ],
+    [
+     0.4249032941805516,
+     0.421875,
+     64
+    ],
+    [
+     0.5816944976100227,
+     0.5303030303030303,
+     66
+    ],
+    [
+     0.8921650185089555,
+     0.7723577235772358,
+     123
+    ]
+   ]
+  },
+  "other_domains": {
+   "fires new since 2016, 0.2 to 8 km2": {
+    "fires": 38,
+    "storms": 1926,
+    "published M1": {
+     "log_loss": 0.6034608389600575,
+     "mean_predicted": 0.35617143990761896,
+     "mean_observed": 0.14122533748701974
+    },
+    "M1 recalibrated": {
+     "log_loss": 0.27591705182453097,
+     "mean_predicted": 0.14229155705760238,
+     "mean_observed": 0.14122533748701974
+    },
+    "rain and soil": {
+     "log_loss": 0.3041963342072113,
+     "mean_predicted": 0.14375514233287615,
+     "mean_observed": 0.14122533748701974
+    }
+   },
+   "fires new since 2016, under 0.2 km2": {
+    "fires": 30,
+    "storms": 2951,
+    "published M1": {
+     "log_loss": 1.079330364346183,
+     "mean_predicted": 0.41484785598715507,
+     "mean_observed": 0.10098271772280583
+    },
+    "M1 recalibrated": {
+     "log_loss": 0.26503397751274477,
+     "mean_predicted": 0.10753764335749401,
+     "mean_observed": 0.10098271772280583
+    },
+    "rain and soil": {
+     "log_loss": 0.27693265834770325,
+     "mean_predicted": 0.11704992747558421,
+     "mean_observed": 0.10098271772280583
+    }
+   },
+   "California fires new since 2016, 0.2 to 8 km2": {
+    "fires": 16,
+    "storms": 782,
+    "published M1": {
+     "log_loss": 0.6514469219083198,
+     "mean_predicted": 0.4443542000041848,
+     "mean_observed": 0.20460358056265984
+    },
+    "M1 recalibrated": {
+     "log_loss": 0.3174633141523576,
+     "mean_predicted": 0.20708618260944608,
+     "mean_observed": 0.20460358056265984
+    },
+    "rain and soil": {
+     "log_loss": 0.3984187819903701,
+     "mean_predicted": 0.1898915005791142,
+     "mean_observed": 0.20460358056265984
+    }
+   },
+   "California, any area": {
+    "fires": 35,
+    "storms": 2676,
+    "published M1": {
+     "log_loss": 0.8505231637277302,
+     "mean_predicted": 0.40369789195771955,
+     "mean_observed": 0.18647234678624813
+    },
+    "M1 recalibrated": {
+     "log_loss": 0.4699272841141772,
+     "mean_predicted": 0.22481525730923818,
+     "mean_observed": 0.18647234678624813
+    },
+    "rain and soil": {
+     "log_loss": 0.4917314856145076,
+     "mean_predicted": 0.24606225881445856,
+     "mean_observed": 0.18647234678624813
+    }
+   }
+  }
+ },
+ "realised": {
+  "cost_ratio": [
+   0.02,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8
+  ],
+  "flow_share": 0.23129770992366414,
+  "recalibrated model": {
+   "mean": [
+    0.0,
+    0.0020229007633587774,
+    -0.006641221374045814,
+    -0.007022900763358774,
+    -0.00671755725190841,
+    -0.005038167938931294,
+    0.01328244274809162,
+    0.013358778625954198,
+    0.017099236641221354,
+    0.00465648854961832,
+    0.0019847328244274867
+   ],
+   "low": [
+    0.0,
+    0.00018864666300466907,
+    -0.016981681413336433,
+    -0.027978303826676074,
+    -0.025896435570798675,
+    -0.018018097602903255,
+    -0.004727686734517854,
+    -0.008366150748963248,
+    -0.0011424394676228416,
+    -0.007039434523809527,
+    -0.006242527222369308
+   ],
+   "high": [
+    0.0,
+    0.004488373080311171,
+    0.0030243217465027537,
+    0.005394450025113025,
+    0.004146749313848607,
+    0.007741167910978603,
+    0.029741345364505855,
+    0.03227865875348696,
+    0.040813538839203606,
+    0.023345129920723028,
+    0.0198181189336033
+   ]
+  },
+  "published model": {
+   "mean": [
+    0.0,
+    0.0008015267175572523,
+    -0.0024427480916030583,
+    -0.00022900763358778842,
+    0.005801526717557255,
+    0.008244274809160306,
+    0.009618320610687028,
+    0.009923664122137405,
+    0.010839694656488544,
+    0.012290076335877859,
+    0.00778625954198473
+   ],
+   "low": [
+    0.0,
+    -0.0015519242602226322,
+    -0.00847201594923684,
+    -0.013161022840119158,
+    -0.010054725241545888,
+    -0.02148301516639888,
+    -0.02401658642399873,
+    -0.019346118334134035,
+    -0.01068807848944835,
+    -0.010861000349284984,
+    -0.011189315601256555
+   ],
+   "high": [
+    0.0,
+    0.003461260995375502,
+    0.004176454841033426,
+    0.009420822041520154,
+    0.020835821956769012,
+    0.03277096167865951,
+    0.03729816040847072,
+    0.03538425672300726,
+    0.029575478616477007,
+    0.036420531646559666,
+    0.02678358446033104
+   ]
+  }
+ },
+ "model": {
+  "recalibrated_coefficients": [
+   -3.0911174449860557,
+   0.20276107534533638,
+   0.3313412694667693,
+   0.34617744571154996
+  ],
+  "soil_kf": 0.23,
+  "one_year_i15": 27.78,
+  "days_between_daylight_passes": 19.573710075394768,
+  "mean_wait_for_a_clear_pass": 27.96244296484967,
+  "first_flow_days_used": 24,
+  "risk_ratio": {
+   "dry months 109 of 148, other months 22 of 108": 3.6154791154791157,
+   "dry months 109 of 131, other months 39 of 125": 2.6668623996868273
+  },
+  "base": {
+   "burning": 14,
+   "latency": 5,
+   "clear": 0.7,
+   "lead": 14,
+   "effect": 0.7,
+   "ratio": 0.45,
+   "dry": 0.578125,
+   "error": 0.2,
+   "p_wet": 0.02,
+   "cut": 0.4
+  }
+ },
+ "second_hazard": {
+  "mean_probability": 0.3878152898107663,
+  "lowest_state": 0.09783476378703387,
+  "highest_state": 0.7031396029506145,
+  "states": 661,
+  "products": {
+   "perfect severity": {
+    "no_clock_zero_outside": [
+     0.1,
+     0.7025
+    ],
+    "with_clock_zero_outside": [
+     0.33,
+     0.6925
+    ],
+    "with_clock_over_1pct_of_cost": [
+     0.34,
+     0.5125000000000001
+    ],
+    "peak_share_of_cost_no_clock": 0.11522547717920247,
+    "peak_share_of_cost_with_clock": 0.0632779494732538,
+    "peak_at_ratio": 0.3875
+   },
+   "five classes, error 0.055 (EMIT, coincident error)": {
+    "no_clock_zero_outside": [
+     0.155,
+     0.585
+    ],
+    "with_clock_zero_outside": [
+     0.34750000000000003,
+     0.5725
+    ],
+    "with_clock_over_1pct_of_cost": [
+     0.3575,
+     0.47750000000000004
+    ],
+    "peak_share_of_cost_no_clock": 0.09289659408048143,
+    "peak_share_of_cost_with_clock": 0.04837750968104205,
+    "peak_at_ratio": 0.3875
+   },
+   "five classes, error 0.148 (EMIT, other-date error)": {
+    "no_clock_zero_outside": [
+     0.21250000000000002,
+     0.5525
+    ],
+    "with_clock_zero_outside": [
+     0.36,
+     0.54
+    ],
+    "with_clock_over_1pct_of_cost": [
+     0.3675,
+     0.455
+    ],
+    "peak_share_of_cost_no_clock": 0.07764398710649115,
+    "peak_share_of_cost_with_clock": 0.035648970147697655,
+    "peak_at_ratio": 0.3875
+   },
+   "five classes, error 0.30": {
+    "no_clock_zero_outside": [
+     0.28750000000000003,
+     0.485
+    ],
+    "with_clock_zero_outside": [
+     0.375,
+     0.47250000000000003
+    ],
+    "with_clock_over_1pct_of_cost": [
+     0.3825,
+     0.41000000000000003
+    ],
+    "peak_share_of_cost_no_clock": 0.0529285169197491,
+    "peak_share_of_cost_with_clock": 0.017850141173173358,
+    "peak_at_ratio": 0.3875
+   },
+   "sixty classes, error 0.055": {
+    "no_clock_zero_outside": [
+     0.13,
+     0.615
+    ],
+    "with_clock_zero_outside": [
+     0.34500000000000003,
+     0.605
+    ],
+    "with_clock_over_1pct_of_cost": [
+     0.35500000000000004,
+     0.4925
+    ],
+    "peak_share_of_cost_no_clock": 0.09582606521758161,
+    "peak_share_of_cost_with_clock": 0.04983017536908024,
+    "peak_at_ratio": 0.3875
+   }
+  },
+  "class_probability": {
+   "unburned": 0.15421149526354405,
+   "low": 0.25824457380203536,
+   "moderate-low": 0.3670177912472718,
+   "moderate-high": 0.4937349911286968,
+   "high": 0.5850512676234092
+  },
+  "class_share": {
+   "unburned": 0.08769937863131,
+   "low": 0.18624613127791273,
+   "moderate-low": 0.33711563889591173,
+   "moderate-high": 0.27467852786667146,
+   "high": 0.11426032332819482
+  },
+  "sigma": {
+   "0.055 (EMIT, coincident error)": 0.05471834711916617,
+   "0.148 (EMIT, other-date error)": 0.14773953722174868,
+   "0.30": 0.3
+  }
+ },
+ "timing": {
+  "arrival_day": {
+   "0": {
+    "zero_outside": [
+     0.16,
+     0.5800000000000001
+    ],
+    "peak_share_of_cost": 0.09165775002410848
+   },
+   "20": {
+    "zero_outside": [
+     0.27,
+     0.5700000000000001
+    ],
+    "peak_share_of_cost": 0.08236926290330697
+   },
+   "40": {
+    "zero_outside": [
+     0.35000000000000003,
+     0.52
+    ],
+    "peak_share_of_cost": 0.04856526059481632
+   },
+   "60": {
+    "zero_outside": [
+     0.37000000000000005,
+     0.49000000000000005
+    ],
+    "peak_share_of_cost": 0.029988286353213447
+   },
+   "90": {
+    "zero_outside": [
+     0.39,
+     0.45
+    ],
+    "peak_share_of_cost": 0.009559280520600231
+   },
+   "120": {
+    "zero_outside": [
+     0.39,
+     0.41000000000000003
+    ],
+    "peak_share_of_cost": 0.0034257423131294666
+   },
+   "180": {
+    "zero_outside": null,
+    "peak_share_of_cost": 0.0
+   },
+   "240": {
+    "zero_outside": null,
+    "peak_share_of_cost": 0.0
+   }
+  },
+  "lead_days": {
+   "0": {
+    "zero_outside": [
+     0.31,
+     0.5700000000000001
+    ],
+    "peak_share_of_cost": 0.06287567708862372
+   },
+   "7": {
+    "zero_outside": [
+     0.34,
+     0.5700000000000001
+    ],
+    "peak_share_of_cost": 0.05613270865683007
+   },
+   "14": {
+    "zero_outside": [
+     0.35000000000000003,
+     0.5700000000000001
+    ],
+    "peak_share_of_cost": 0.04752592955421458
+   },
+   "30": {
+    "zero_outside": [
+     0.35000000000000003,
+     0.52
+    ],
+    "peak_share_of_cost": 0.029095678238902335
+   },
+   "60": {
+    "zero_outside": [
+     0.30000000000000004,
+     0.39
+    ],
+    "peak_share_of_cost": 0.014924214861209196
+   },
+   "90": {
+    "zero_outside": [
+     0.1,
+     0.34
+    ],
+    "peak_share_of_cost": 0.03484152308469016
+   }
+  }
+ },
+ "wrong_model": {
+  "right model": {
+   "best": 0.018431282143593797,
+   "worst": 0.0,
+   "worst_at_ratio": 0.02,
+   "hurts_between": null,
+   "share_of_ratios_where_it_hurts": 0.0
+  },
+  "planner uses published M1": {
+   "best": 0.13024718341394986,
+   "worst": -0.045215131778744755,
+   "worst_at_ratio": 0.655,
+   "hurts_between": [
+    0.635,
+    0.8350000000000001
+   ],
+   "share_of_ratios_where_it_hurts": 0.21243523316062177,
+   "promised_at_worst": 0.02032899737699323,
+   "cost_without_at_worst": 0.38781528981076646
+  },
+  "planner trusts error 0.055, truth 0.15": {
+   "best": 0.013092848269104729,
+   "worst": -0.004088558284365773,
+   "worst_at_ratio": 0.35000000000000003,
+   "hurts_between": [
+    0.35000000000000003,
+    0.5700000000000001
+   ],
+   "share_of_ratios_where_it_hurts": 0.06735751295336788
+  },
+  "planner trusts error 0.055, truth 0.30": {
+   "best": 0.004414427029418078,
+   "worst": -0.01235028654450493,
+   "worst_at_ratio": 0.35000000000000003,
+   "hurts_between": [
+    0.35000000000000003,
+    0.5700000000000001
+   ],
+   "share_of_ratios_where_it_hurts": 0.20207253886010362
+  }
+ },
+ "cascade": {
+  "fire_flag_matters_for_treat_cost_per_loss": [
+   0.01333918495297806,
+   0.025695584415584418
+  ],
+  "panels": {
+   "0.25": {
+    "season_cost_without": 0.2913445869432299,
+    "season_cost_with": 0.2913445869432299,
+    "examples": {
+     "treat 0.015, second loss 0.1": {
+      "first_only": 0.0007525568181818154,
+      "fire_use": 0.0005764588797782938,
+      "debris_use": 0.0,
+      "total": 0.0005764588797782938,
+      "cost_without": 0.04602314131024279
+     },
+     "treat 0.015, second loss 1.0": {
+      "first_only": 0.0007525568181818154,
+      "fire_use": 0.0,
+      "debris_use": 0.0,
+      "total": 0.0,
+      "cost_without": 0.0539274358297006
+     },
+     "treat 0.03, second loss 0.1": {
+      "first_only": 0.0,
+      "fire_use": 0.0,
+      "debris_use": 0.0,
+      "total": 0.0,
+      "cost_without": 0.05170523551707132
+     },
+     "treat 0.03, second loss 1.0": {
+      "first_only": 0.0,
+      "fire_use": 0.0017400763206135983,
+      "debris_use": 0.0,
+      "total": 0.0017400763206135983,
+      "cost_without": 0.06487905971616767
+     },
+     "treat 0.03, second loss 5.0": {
+      "first_only": 0.0,
+      "fire_use": 0.0,
+      "debris_use": 0.0,
+      "total": 0.0,
+      "cost_without": 0.10405763369395757
+     }
+    }
+   },
+   "0.45": {
+    "season_cost_without": 0.38781528981076646,
+    "season_cost_with": 0.38089980162885756,
+    "examples": {
+     "treat 0.015, second loss 0.1": {
+      "first_only": 0.0007525568181818154,
+      "fire_use": 0.0005181489174427914,
+      "debris_use": 2.084666053927403e-05,
+      "total": 0.0005431755190774684,
+      "cost_without": 0.046313951147778996
+     },
+     "treat 0.015, second loss 1.0": {
+      "first_only": 0.0007525568181818154,
+      "fire_use": 0.0,
+      "debris_use": 0.00020846660539271256,
+      "total": 0.00020846660539271256,
+      "cost_without": 0.05683553420506263
+     },
+     "treat 0.03, second loss 0.1": {
+      "first_only": 0.0,
+      "fire_use": 0.0,
+      "debris_use": 3.474443423211876e-05,
+      "total": 3.474443423211876e-05,
+      "cost_without": 0.05218991857963166
+     },
+     "treat 0.03, second loss 1.0": {
+      "first_only": 0.0,
+      "fire_use": 0.0030957089474999283,
+      "debris_use": 0.0003474443423211876,
+      "total": 0.0033459749638466985,
+      "cost_without": 0.06972589034177104
+     },
+     "treat 0.03, second loss 5.0": {
+      "first_only": 0.0,
+      "fire_use": 0.0,
+      "debris_use": 0.0010423330269635767,
+      "total": 0.0010423330269635628,
+      "cost_without": 0.11859812557076767
+     }
+    }
+   }
+  }
+ },
+ "sweep": {
+  "all": {
+   "either_number_is_not_zero": 0.1282,
+   "of_those_missed": 0.421606864274571,
+   "of_those_false": 0.1622464898595944,
+   "of_those_off_by_more_than_a_quarter": 0.7453198127925117,
+   "draws": 20000,
+   "worth_exactly_zero": 0.8926,
+   "first_only_says_zero_but_it_has_value": 0.05405,
+   "first_only_says_value_but_it_is_zero": 0.0208,
+   "first_only_too_high": 0.0516,
+   "first_only_too_low": 0.0766,
+   "true_over_booked_where_both_positive": [
+    0.43907592944891893,
+    0.9785585923146662,
+    2.0337538990858612
+   ],
+   "second_use_larger_than_first": 0.31517690875232773,
+   "wrong_purchase_at_0.0001": 0.04325,
+   "should_buy_at_0.0001": 0.0645,
+   "wrong_purchase_at_0.001": 0.01945,
+   "should_buy_at_0.001": 0.028,
+   "wrong_purchase_at_0.01": 0.0021,
+   "should_buy_at_0.01": 0.0025
+  },
+  "by_second_loss": {
+   "0.01 to 0.1": {
+    "either_number_is_not_zero": 0.10379481025948703,
+    "of_those_missed": 0.31213872832369943,
+    "of_those_false": 0.011560693641618497,
+    "of_those_off_by_more_than_a_quarter": 0.37716763005780346,
+    "draws": 6667,
+    "worth_exactly_zero": 0.8974051297435128,
+    "first_only_says_zero_but_it_has_value": 0.03239838008099595,
+    "first_only_says_value_but_it_is_zero": 0.00119994000299985,
+    "first_only_too_high": 0.041997900104994754,
+    "first_only_too_low": 0.06179691015449228,
+    "true_over_booked_where_both_positive": [
+     0.8850095901024242,
+     0.9902381761464945,
+     1.1545112865163498
+    ],
+    "second_use_larger_than_first": 0.30409356725146197,
+    "wrong_purchase_at_0.0001": 0.0025498725063746812,
+    "should_buy_at_0.0001": 0.05504724763761812,
+    "wrong_purchase_at_0.001": 0.0010499475026248687,
+    "should_buy_at_0.001": 0.02294885255737213,
+    "wrong_purchase_at_0.01": 0.00014999250037498125,
+    "should_buy_at_0.01": 0.00119994000299985
+   },
+   "0.1 to 1": {
+    "either_number_is_not_zero": 0.11909404529773511,
+    "of_those_missed": 0.3690176322418136,
+    "of_those_false": 0.0743073047858942,
+    "of_those_off_by_more_than_a_quarter": 0.739294710327456,
+    "draws": 6667,
+    "worth_exactly_zero": 0.8897555122243888,
+    "first_only_says_zero_but_it_has_value": 0.0439478026098695,
+    "first_only_says_value_but_it_is_zero": 0.008849557522123894,
+    "first_only_too_high": 0.047097645117744114,
+    "first_only_too_low": 0.071996400179991,
+    "true_over_booked_where_both_positive": [
+     0.3876909386571144,
+     0.9148301908032632,
+     2.3751992094059338
+    ],
+    "second_use_larger_than_first": 0.3142857142857143,
+    "wrong_purchase_at_0.0001": 0.02039898005099745,
+    "should_buy_at_0.0001": 0.060296985150742465,
+    "wrong_purchase_at_0.001": 0.008699565021748913,
+    "should_buy_at_0.001": 0.024898755062246886,
+    "wrong_purchase_at_0.01": 0.0008999550022498875,
+    "should_buy_at_0.01": 0.0019499025048747563
+   },
+   "1 to 10": {
+    "either_number_is_not_zero": 0.1617161716171617,
+    "of_those_missed": 0.5306122448979592,
+    "of_those_false": 0.323747680890538,
+    "of_those_off_by_more_than_a_quarter": 0.9860853432282004,
+    "draws": 6666,
+    "worth_exactly_zero": 0.8906390639063907,
+    "first_only_says_zero_but_it_has_value": 0.0858085808580858,
+    "first_only_says_value_but_it_is_zero": 0.052355235523552354,
+    "first_only_too_high": 0.06570657065706571,
+    "first_only_too_low": 0.096009600960096,
+    "true_over_booked_where_both_positive": [
+     0.11120113404466365,
+     0.6951965536671266,
+     6.572287312639664
+    ],
+    "second_use_larger_than_first": 0.32647462277091904,
+    "wrong_purchase_at_0.0001": 0.10681068106810682,
+    "should_buy_at_0.0001": 0.07815781578157815,
+    "wrong_purchase_at_0.001": 0.048604860486048604,
+    "should_buy_at_0.001": 0.036153615361536155,
+    "wrong_purchase_at_0.01": 0.005250525052505251,
+    "should_buy_at_0.01": 0.00435043504350435
+   }
+  },
+  "draws_within_100x_of_the_zero_cutoff": 0,
+  "interaction": {
+   "debris_use_and_fire_use_add_up_exactly": 0.99735,
+   "parts_overstate_total": 0.0012,
+   "parts_understate_total": 0.00145
+  }
+ },
+ "variants": {
+  "main": {
+   "worth_exactly_zero": 0.8905,
+   "first_only_says_zero_but_it_has_value": 0.05516666666666667,
+   "first_only_says_value_but_it_is_zero": 0.021,
+   "of_those_missed": 0.4227330779054917,
+   "of_those_false": 0.16091954022988506,
+   "wrong_purchase_at_0.001": 0.019166666666666665
+  },
+  "published M1 is the truth": {
+   "worth_exactly_zero": 0.898,
+   "first_only_says_zero_but_it_has_value": 0.05266666666666667,
+   "first_only_says_value_but_it_is_zero": 0.026,
+   "of_those_missed": 0.4114583333333333,
+   "of_those_false": 0.203125,
+   "wrong_purchase_at_0.001": 0.0205
+  },
+  "debris flows half as likely (logit - 0.7)": {
+   "worth_exactly_zero": 0.8816666666666667,
+   "first_only_says_zero_but_it_has_value": 0.06166666666666667,
+   "first_only_says_value_but_it_is_zero": 0.018666666666666668,
+   "of_those_missed": 0.45012165450121655,
+   "of_those_false": 0.1362530413625304,
+   "wrong_purchase_at_0.001": 0.019
+  },
+  "debris flows equally likely on every day": {
+   "worth_exactly_zero": 0.8748333333333334,
+   "first_only_says_zero_but_it_has_value": 0.071,
+   "first_only_says_value_but_it_is_zero": 0.021166666666666667,
+   "of_those_missed": 0.48519362186788156,
+   "of_those_false": 0.14464692482915717,
+   "wrong_purchase_at_0.001": 0.0215
+  },
+  "dry fuel risk ratio 10": {
+   "worth_exactly_zero": 0.839,
+   "first_only_says_zero_but_it_has_value": 0.0535,
+   "first_only_says_value_but_it_is_zero": 0.027,
+   "of_those_missed": 0.2845744680851064,
+   "of_those_false": 0.14361702127659576,
+   "wrong_purchase_at_0.001": 0.03766666666666667
+  }
+ }
+}
