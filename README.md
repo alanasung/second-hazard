@@ -130,7 +130,7 @@ wrong ones acts on it.
 Left, simulated: the planner uses M1 as published while the recalibrated model is true. For `r` between
 0.64 and 0.84 seeing the
 image raises the real cost. At the worst point the planner expects to gain
-0.020 per unit of debris-flow loss and loses
+0.020 per unit of debris-flow loss, but the true value is
 -0.045, on a season cost of
 0.39. Just below that range the same wrong planner gains more than a
 correct one ever could (0.13), because the image talks it out of a bad default.
